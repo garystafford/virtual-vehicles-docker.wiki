@@ -1,4 +1,3 @@
-# Building Virtual-Vehicle with Docker
 Repository for files related to containerizing [Virtual-Vehicles](https://github.com/garystafford/virtual-vehicles-demo) project, using Docker. Repository contains a ```Dockerfile``` and required build artifacts, from Jenkins CI, for all (4) Virtual-Vehicles microservices. See blog post series [here](http://wp.me/p1RD28-1pm) for details on using the Virtual-Vehicles microservices-based REST API.
 
 #### Overview ####
